@@ -62,8 +62,8 @@ dependencies:
   # und die Standby-Buckets lassen nichts anderes durch, und Web-Push liefe
   # auf Chrome/Android ebenfalls über Googles Dienst. Deckt Android und Web
   # mit einem Paket ab.
-  firebase_core: ^4.15.2
-  firebase_messaging: ^16.7.1
+  firebase_core: ^5.2.0
+  firebase_messaging: ^17.1.0
   # Wer sitzt an diesem Gerät (#121). Kam bisher nur transitiv über
   # supabase_flutter herein — seit `lib/` selbst dort ablegt, gehört sie
   # deklariert. Achtung: Die Android-Backup-Regeln schließen
