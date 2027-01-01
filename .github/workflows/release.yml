@@ -54,7 +54,7 @@ jobs:
       # `enforce_admins` ist aus — ein direkter Push am Branch-Schutz vorbei
       # käme sonst ungeprüft bis in Tag, APK und Pages-Deploy. Läuft nur, wenn
       # tatsächlich released wird, damit Doku-Pushes schnell bleiben.
-      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2
         if: steps.decide.outputs.release == 'true'
         with:
           channel: stable
@@ -93,7 +93,7 @@ jobs:
         with:
           distribution: temurin
           java-version: "17"
-      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2
         with:
           channel: stable
           flutter-version: ${{ env.FLUTTER_VERSION }}
@@ -216,7 +216,7 @@ jobs:
       # `make_latest: false` ist dabei kein Beiwerk: Ohne die Zeile setzt
       # GitHub das neueste Release trotzdem als „latest", auch ein
       # Prerelease-markiertes.
-      - uses: softprops/action-gh-release@efb35369e0ad2afab669f228072c1b0d510eae64 # v3
+      - uses: softprops/action-gh-release@4b16ca36ffa01f3b44351ceb81325d21f48602d5 # v3
         with:
           tag_name: ${{ needs.version.outputs.tag }}
           body_path: release-body.md
